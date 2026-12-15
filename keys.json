@@ -1,0 +1,15 @@
+{
+  "layout:nostromo": {
+    "cmd-/": "mod.open:nostromo-help",
+    "cmd-shift-/": "mod.open:nostromo-help",
+    "ctrl-1": "nostromo-side.space1",
+    "ctrl-2": "nostromo-side.space2",
+    "ctrl-3": "nostromo-side.space3",
+    "ctrl-4": "nostromo-side.space4",
+    "ctrl-5": "nostromo-side.space5",
+    "ctrl-6": "nostromo-side.space6",
+    "ctrl-7": "nostromo-side.space7",
+    "ctrl-8": "nostromo-side.space8",
+    "ctrl-9": "nostromo-side.space9"
+  }
+}
