@@ -1,6 +1,6 @@
 # Nostromo
 
-<b>Give your agents a ship.</b><br>Nostromo is a redesign of [Herdr](https://herdr.dev) inspired by the ship computers of 1970s science fiction: green phosphor type, a small blinking screen, and a grill of lamps that shows what your agents are doing.
+<b>Give your agents a ship.</b><br>Nostromo is a redesign of [Herdr](https://herdr.dev), styled like a 1970s ship computer, with a blinking screen and a grill of lamps that show what your agents are doing.
 
 ![Nostromo](preview.png)
 
@@ -17,16 +17,20 @@
 
 ## The block and the grill
 
+The block is the small screen at the top of the sidebar, and the grill of lamps sits next to it. Both follow the most urgent thing your agents are doing.
+
 | State | Grill | Block |
 |---|---|---|
-| **Standby** | A few lamps drift on and off | A slow blinking underscore |
-| **Processing** | Clusters of lamps flicker | A blinking cursor |
-| **Inquiry** | Rows strobe amber in turn | An amber pulse |
-| **Complete** | Every lamp holds white (ink in light) | A steady block |
-
-Standby means all agents are idle, Processing means an agent is working, Inquiry means an agent needs you, and Complete means an agent is done.
+| **Standby**<br>All agents are idle | A few lamps drift on and off | A slow blinking underscore |
+| **Processing**<br>An agent is working | Clusters of lamps flicker | A blinking cursor |
+| **Inquiry**<br>An agent needs you | Rows strobe amber in turn | An amber pulse |
+| **Complete**<br>An agent is done | Every lamp holds white (ink in light) | A steady block |
 
 ## Install
+
+The easy way: ask your agent to add `herdr.dev/layouts/jordan-sussman/herdr-nostromo`.
+
+By hand:
 
 1. Copy `layouts/`, `mods/`, `themes/` and `sounds/` into `~/.config/herdr-app/`.
 2. Merge the `layout:nostromo` section of `keys.json` into your own `keys.json`.

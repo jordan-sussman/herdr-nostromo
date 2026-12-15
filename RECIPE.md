@@ -1,6 +1,6 @@
 # Nostromo
 
-A redesign of Herdr inspired by the ship computers of 1970s science fiction. Green phosphor type, square tabs and mono capitals replace soft pills. At the top of the sidebar, a small screen (the block) and a grill of lamps show what your agents are doing. It has a dark theme, a light theme and a light theme with dark terminals, plus a file explorer, search, git and a code editor.
+A redesign of Herdr styled like a 1970s ship computer, with green phosphor type, square tabs in mono capitals, and a small screen (the block) and a grill of lamps that show what your agents are doing. It introduces a new look, animations, optional sound effects, and themes, with a file explorer, search, git, and a code editor built in.
 
 ![Nostromo](preview.png)
 
