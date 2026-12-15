@@ -1,6 +1,6 @@
 # Nostromo
 
-<b>Give your agents a ship's computer.</b><br>Nostromo is a redesign of [Herdr](https://herdr.dev), inspired by the ship computer in *Alien*, with a grill of lights that shows what your agents are doing.
+<b>Give your agents a helm.</b><br>Nostromo is a redesign of [Herdr](https://herdr.dev), inspired by the ship computer in *Alien*.
 
 ![Nostromo](preview.png)
 
