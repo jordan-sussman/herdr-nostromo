@@ -39,7 +39,7 @@ By hand:
 
 To build it from scratch, give your agent [RECIPE.md](RECIPE.md).
 
-The look is inspired by the ship computer in the 1979 film *Alien*. Nostromo is a fan project and is not affiliated with or endorsed by the film's owners. No art, text or sound from the film is used.
+Nostromo is an unofficial project and is not affiliated with or endorsed by the owners of *Alien*. No art, text or sound from the film is used.
 
 ## License
 
