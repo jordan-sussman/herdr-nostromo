@@ -1,13 +1,13 @@
 # Nostromo
 
-<b>Give your agents a ship.</b><br>Nostromo is a redesign of [Herdr](https://herdr.dev), styled like a 1970s ship computer, with a blinking screen and a grill of lamps that show what your agents are doing.
+<b>Give your agents a ship's computer.</b><br>Nostromo is a redesign of [Herdr](https://herdr.dev), inspired by the ship computer in *Alien*, with a grill of lights that shows what your agents are doing.
 
 ![Nostromo](preview.png)
 
 ## Highlights
 
 - A redesign of Herdr: layout, themes, fonts, animations and sounds
-- A block and a lamp grill at the top of the sidebar that follow the most urgent thing your agents are doing
+- A block and a grill of lights at the top of the sidebar that follow the most urgent thing your agents are doing
 - Square tabs and pane headers in mono capitals, with PROCESSING, NEEDS YOU and COMPLETE in each pane header
 - A rising tone when an agent finishes and a stuttering alarm when one needs you, with a mute button
 - Dark and light themes, plus a light theme with dark terminals, switched from the sidebar
@@ -17,14 +17,14 @@
 
 ## The block and the grill
 
-The block is the small screen at the top of the sidebar, and the grill of lamps sits next to it. Both follow the most urgent thing your agents are doing.
+The block is the small screen at the top of the sidebar, and the grill of lights sits next to it. Both follow the most urgent thing your agents are doing.
 
 | State | Grill | Block |
 |---|---|---|
-| **Standby**<br>All agents are idle | A few lamps drift on and off | A slow blinking underscore |
-| **Processing**<br>An agent is working | Clusters of lamps flicker | A blinking cursor |
+| **Standby**<br>All agents are idle | A few lights drift on and off | A slow blinking underscore |
+| **Processing**<br>An agent is working | Clusters of lights flicker | A blinking cursor |
 | **Inquiry**<br>An agent needs you | Rows strobe amber in turn | An amber pulse |
-| **Complete**<br>An agent is done | Every lamp holds white (ink in light) | A steady block |
+| **Complete**<br>An agent is done | Every light holds white (ink in light) | A steady block |
 
 ## Install
 

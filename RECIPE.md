@@ -1,6 +1,6 @@
 # Nostromo
 
-A redesign of Herdr styled like a 1970s ship computer, with green phosphor type, square tabs in mono capitals, and a small screen (the block) and a grill of lamps that show what your agents are doing. It introduces a new look, animations, optional sound effects, and themes, with a file explorer, search, git, and a code editor built in.
+A redesign of Herdr inspired by the ship computer in *Alien*, with green phosphor type, square tabs in mono capitals, and a small screen (the block) and a grill of lights that show what your agents are doing. It introduces a new look, animations, optional sound effects, and themes, with a file explorer, search, git, and a code editor built in.
 
 ![Nostromo](preview.png)
 
