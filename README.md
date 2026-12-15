@@ -39,7 +39,7 @@ By hand:
 
 To build it from scratch, give your agent [RECIPE.md](RECIPE.md).
 
-Nostromo is an unofficial project and is not affiliated with the owners of *Alien*. No art, text or sound from the film is used.
+Nostromo is an unofficial project, not affiliated with the makers of *Alien*.
 
 ## License
 
