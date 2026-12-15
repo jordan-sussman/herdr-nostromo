@@ -8,7 +8,6 @@
 
 - A redesign of Herdr: layout, themes, fonts, animations and sounds
 - A block and a grill of lights at the top of the sidebar that follow the most urgent thing your agents are doing
-- Square tabs and pane headers in mono capitals, with PROCESSING, NEEDS YOU and COMPLETE in each pane header
 - A rising tone when an agent finishes and a stuttering alarm when one needs you, with a mute button
 - Dark and light themes, plus a light theme with dark terminals, switched from the sidebar
 - Built-in file explorer, search, git and a code editor
