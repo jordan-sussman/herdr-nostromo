@@ -53,7 +53,7 @@ The block and the grill follow the most urgent state across every agent: needs y
 
 - **Blinking:** a cursor is an opacity loop from 4 to −3, linear, every 1060 ms. Opacity clamps to 0–1, so the swing reads as a hard on and off with a short fade.
 - **The agent list:** a working agent shows a 7 × 11 blinking cursor. Needs you is a pulsing 7 px amber square with NEEDS YOU beside it in full rows. Done is a 7 px square. Idle is a 7 px square outline.
-- **Sounds:** Herdr plays `sounds/nostromo-done.wav` when an agent finishes and `sounds/nostromo-blocked.wav` when one needs you, as `settings.json` names them. On macOS Herdr plays sounds with `afplay`, so WAV works even though the docs say MP3. When you watched an agent finish, Herdr stays silent, so the sidebar plays the done sound itself. The sound button mutes both.
+- **Sounds:** Herdr plays `sounds/nostromo-done.wav` (a rising, stuttering tone) when an agent finishes and `sounds/nostromo-blocked.wav` (a falling, stuttering alarm) when one needs you, as `settings.json` names them. On macOS Herdr plays sounds with `afplay`, so WAV works even though the docs say MP3. When you watched an agent finish, Herdr stays silent, so the sidebar plays the done sound itself. The sound button mutes both.
 - **The fold button** (or ⌘B) folds the sidebar to a 76 px rail with the block, a 3-row grill, and the space and agent cells.
 - **Theme button** opens a small popup: light, dark, or match the system, and dark or matching terminals for the light theme.
 - **⌘/** opens the keyboard shortcuts.
@@ -65,7 +65,6 @@ The block and the grill follow the most urgent state across every agent: needs y
 - Mods: `nostromo-side` (sidebar: `main.js` holds the block and the grill, plus `spaces.js`, `agents.js`, `menus.js` and `sidebar.js`), `nostromo-tabs`, `nostromo-pane`, `nostromo-files`, `nostromo-search`, `nostromo-changes`, `nostromo-editor`, `nostromo-empty`, `nostromo-help` and `nostromo-theme`. They are clones of the shipped `sheet-*`, `files`, `changes` and `help` mods, version 0.1.19.
 - Motion: `loop("opacity", …)` only. Loops share one clock and take no delay, so the grill gets its texture from different periods (standby and processing) and opposite phases (inquiry).
 - `themes/nostromo-dark.json`, `nostromo-light.json` and `nostromo-light-ink.json`. `keys.json`: a `layout:nostromo` section mapping `cmd-/` to `mod.open:nostromo-help` and `ctrl-1`…`ctrl-9` to the spaces.
-- `sounds/nostromo-blocked.wav` (1.15 s): two flat pulse waves (30% duty), 440 Hz then 370 Hz, each 0.3 s, ring-modulated by a square at 147 Hz and 123 Hz, with a rounded stutter that dips to 30% ten times a second, over a faint 60 Hz hum. `sounds/nostromo-done.wav` (1.05 s) is its sibling: a 0.16 s stuttered tone at 370 Hz rising to a steady 0.26 s tone at 494 Hz, a little quieter. Each tone fades in over 12 ms and out over 40 ms. Both are mono 44.1 kHz WAV at about half the loudness of a typical alert, aged with a two-pole low-pass near 1.2 kHz, light hiss, coarse sample steps, and echoes at 60 ms (30%) and 170 ms (18%) for a hollow room.
 - Fonts (not included, all free): IBM Plex Sans and IBM Plex Mono from github.com/IBM/plex (the **static** TTFs), and Doto from Google Fonts.
 
 ## Watch out
